@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #9c6217;
+}
+
+.nome{
+    color:#ffffff;
+    background-color: #0000ff;
+    padding: 10px;
+    font-size: 50px;
+    margin-block:30px;
+    text-align: center;
+}
+.cor1{
+    color:#ffffff;
+    background-color: #7fc146;
+    padding: 10px;
+}
+.cor2{
+    color:#ffffff;
+    background-color: #1d1d64;
+    padding: 10px;
+}
+.cor3{
+    color:#ffffff;
+    background-color: #111121;
+    padding: 10px;
+}
